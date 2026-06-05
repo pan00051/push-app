@@ -168,7 +168,7 @@ Push is currently being prepared for its first App Store submission.
 
 Current App Store metadata:
 
-- **App Name**: Push Tasks
+- **App Name**: Push
 - **Subtitle**: Track Multiple Workstreams
 - **Category**: Productivity
 - **Secondary Category**: Lifestyle
